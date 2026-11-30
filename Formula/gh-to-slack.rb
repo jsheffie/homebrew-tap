@@ -1,8 +1,8 @@
 class GhToSlack < Formula
   desc "Format and paste GitHub CLI output into Slack with rich links"
   homepage "https://github.com/jsheffie/gh-to-slack"
-  url "https://github.com/jsheffie/gh-to-slack/archive/refs/tags/v1.0.12.tar.gz"
-  sha256 "6ac1d65a9678025ca8f7058fa92e9906ef6b71963a27976b6729ee68a5818991"
+  url "https://github.com/jsheffie/gh-to-slack/archive/refs/tags/v1.1.0.tar.gz"
+  sha256 "9ca1a13027b0eaaa09985f0efe2b8459f88d4ceb435605fb477a4c7f15e0fe1d"
   license "MIT"
 
   depends_on "gh"
